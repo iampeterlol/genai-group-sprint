@@ -1,4 +1,4 @@
-# FX App — GenAI Team Sprint
+# FX App — GenAI Team Sprint(Bill,Peter,Alex,Shawn)
 
 A **running full-stack skeleton** (MySQL + Spring Boot + HTML/CSS/JS). Your team grows it into
 a working currency-exchange app this afternoon by shipping features — using AI to go fast, and
