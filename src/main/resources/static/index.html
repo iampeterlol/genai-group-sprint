@@ -76,6 +76,32 @@
       <p id="rates-status" class="status">Loading latest rates...</p>
     </div>
 
+    <div class="panel">
+      <h2>Look up a pair</h2>
+      <p class="lede">Select one base/quote pair and load the latest single rate.</p>
+      <form id="pair-lookup-form" autocomplete="off">
+        <label for="lookup-base">Base</label>
+        <select id="lookup-base" name="base"></select>
+        <label for="lookup-quote">Quote</label>
+        <select id="lookup-quote" name="quote"></select>
+        <button type="submit">Look up</button>
+      </form>
+      <p id="pair-lookup-status" class="status">Choose a pair to look up.</p>
+      <table>
+        <thead>
+        <tr>
+          <th>Base</th>
+          <th>Quote</th>
+          <th>Rate</th>
+          <th>Rate Date</th>
+        </tr>
+        </thead>
+        <tbody id="pair-lookup-rows">
+        <tr><td colspan="4" class="status">No pair loaded yet.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
     <p class="footer-note">
       Start with the <a class="link" href="/currencies.html">Currencies</a> page, read how it's
       built in <span class="mono">com.fx.sample</span>, then copy that slice for your first

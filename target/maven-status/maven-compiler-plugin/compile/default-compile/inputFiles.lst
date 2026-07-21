@@ -1,0 +1,11 @@
+/Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/FxApplication.java
+/Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/ops/DbHealthController.java
+/Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/ops/HealthController.java
+/Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/rates/Rate.java
+/Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/rates/RateController.java
+/Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/rates/RateNotFoundException.java
+/Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/rates/RateRepository.java
+/Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/sample/Currency.java
+/Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/sample/CurrencyController.java
+/Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/sample/CurrencyRepository.java
+/Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/web/ApiExceptionHandler.java
