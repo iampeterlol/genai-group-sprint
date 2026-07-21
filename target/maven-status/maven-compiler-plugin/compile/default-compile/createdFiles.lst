@@ -1,1 +1,6 @@
+com/fx/convert/ConversionService.class
+com/fx/convert/ConvertPageController.class
+com/fx/convert/ConversionResult.class
+com/fx/convert/ConvertController.class
+com/fx/convert/FeeCalculator.class
 com/fx/rates/RateNotFoundException.class

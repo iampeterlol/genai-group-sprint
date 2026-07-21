@@ -1,4 +1,9 @@
 /Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/FxApplication.java
+/Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/convert/ConversionResult.java
+/Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/convert/ConversionService.java
+/Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/convert/ConvertController.java
+/Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/convert/ConvertPageController.java
+/Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/convert/FeeCalculator.java
 /Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/ops/DbHealthController.java
 /Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/ops/HealthController.java
 /Users/libinchen/Documents/Programming/Java/HSBC/genai-group-sprint/src/main/java/com/fx/rates/Rate.java

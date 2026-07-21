@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FX App - Convert</title>
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header class="topbar">
+  <span class="brand"><span class="fx">FX</span> App</span>
+  <nav class="menu">
+    <a href="/">Welcome</a>
+    <a href="/currencies.html">Currencies</a>
+    <a href="/#latest-rates">Rates</a>
+    <a href="/convert" class="active">Convert</a>
+    <a href="/history">History</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Conversion calculator</h1>
+  <p class="lede">Pick a pair, enter an amount, then see converted amount, fee and total.</p>
+
+  <div class="panel">
+    <form id="convert-form" autocomplete="off">
+      <label for="pair">Pair</label>
+      <select id="pair" name="pair"></select>
+
+      <label for="amount">Amount</label>
+      <input id="amount" name="amount" type="number" step="0.01" min="0.01" placeholder="100.00" required>
+
+      <button type="submit">Convert</button>
+    </form>
+    <p id="convert-status" class="status">Loading pairs...</p>
+
+    <table>
+      <thead>
+      <tr>
+        <th>Amount</th>
+        <th>Rate</th>
+        <th>Converted</th>
+        <th>Fee</th>
+        <th>Total</th>
+      </tr>
+      </thead>
+      <tbody id="convert-rows">
+      <tr><td colspan="5" class="status">No conversion yet.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</main>
+
+<script src="/js/convert.js"></script>
+</body>
+</html>
+
