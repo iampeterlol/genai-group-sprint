@@ -5,6 +5,7 @@ import org.springframework.jdbc.core.RowMapper;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;
+import java.util.Optional;
 
 @Repository
 public class RateRepository {
@@ -35,6 +36,17 @@ public class RateRepository {
 				WHERE rn = 1
 				ORDER BY base_code, quote_code
 				""", MAPPER);
+	}
+
+	public Optional<Rate> findLatestByPair(String base, String quote) {
+		List<Rate> rates = jdbc.query("""
+				SELECT base_code AS base, quote_code AS quote, rate, rate_date AS rateDate
+				FROM fx_rate
+				WHERE base_code = ? AND quote_code = ?
+				ORDER BY rate_date DESC, id DESC
+				LIMIT 1
+				""", MAPPER, base, quote);
+		return rates.stream().findFirst();
 	}
 }
 
