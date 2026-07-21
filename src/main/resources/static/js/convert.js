@@ -54,6 +54,8 @@ async function convert(event) {
       throw new Error(payload.error || ('HTTP ' + res.status));
     }
 
+    await recordTransfer(payload.converted, quote);
+
     rows.innerHTML = `
       <tr>
         <td>${format2(payload.amount)}</td>
@@ -62,12 +64,32 @@ async function convert(event) {
         <td>${format2(payload.fee)}</td>
         <td>${format2(payload.total)}</td>
       </tr>`;
-    status.textContent = `${base}/${quote} converted successfully.`;
+    status.textContent = `${base}/${quote} converted and recorded.`;
     status.classList.remove('err');
   } catch (err) {
     rows.innerHTML = '<tr><td colspan="5" class="status err">Conversion failed.</td></tr>';
     status.textContent = err.message;
     status.classList.add('err');
+  }
+}
+
+async function recordTransfer(convertedAmount, quoteCurrency) {
+  const body = {
+    fromAccount: 1,
+    toAccount: 4,
+    amount: Number(convertedAmount),
+    currencyCode: quoteCurrency
+  };
+
+  const res = await fetch('/api/transfers', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body)
+  });
+
+  if (!res.ok) {
+    const payload = await res.json().catch(() => ({}));
+    throw new Error(payload.error || ('Could not record transfer (HTTP ' + res.status + ')'));
   }
 }
 
